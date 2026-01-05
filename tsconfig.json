@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "target": "es6",
+    // "outDir": "dist",
+    // "rootDir": ".",
+    "outDir": "dist/functions",
+    "rootDir": "src/functions",
+    "sourceMap": true,
+    "strict": false,
+    "esModuleInterop": true
+  }
+}
